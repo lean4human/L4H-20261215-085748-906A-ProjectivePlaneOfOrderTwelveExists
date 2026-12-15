@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-085748-906A-ProjectivePlaneOfOrderTwelveExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "442d02e4c7d1a68ba26f9fb9c0e31185e59418870acf35d84b7098a98a700a87",
+      "source": {
+        "revision": "c73685502fa165dadccf50d6da0764caf3014808",
+        "path": "README.md",
+        "sha256": "cc14621d0466e38f7336401c9692d1ed7bac442fac3cf82aedbcdb754da3b23f",
+        "authors": [
+          "Aaron Sterling"
+        ],
+        "locator": "MathOverflow question 38632, opening objective, with earlier cross-post 1160.",
+        "prior_credit": "Sterling explicitly identifies the longstanding existence problem as the objective. Suetake excluded a collineation group of order sixteen. Akiyama and Suetake excluded a collineation group of order eight."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does a nondegenerate finite projective plane of order $12$ exist?",
+          "title": "Existence of a projective plane of order twelve",
+          "value": "Order twelve is the smallest order whose existence remains unresolved in the cited index. An example would also disprove the prime power conjecture."
+        },
+        "zh": {
+          "statement": "是否存在阶为 $12$ 的非退化有限射影平面？",
+          "title": "十二阶有限射影平面的存在性",
+          "value": "现有索引中，十二阶是最小的待定阶。构造出这样的平面也会否证素数幂猜想。"
+        }
+      }
+    }
+  }
 }
