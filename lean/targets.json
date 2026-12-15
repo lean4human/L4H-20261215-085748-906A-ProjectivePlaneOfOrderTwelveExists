@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "442d02e4c7d1a68ba26f9fb9c0e31185e59418870acf35d84b7098a98a700a87",
       "source": {
-        "revision": "c73685502fa165dadccf50d6da0764caf3014808",
+        "revision": "39504fea6af5030c6846745129670a06852ffd0d",
         "path": "README.md",
-        "sha256": "cc14621d0466e38f7336401c9692d1ed7bac442fac3cf82aedbcdb754da3b23f",
+        "sha256": "19e7d9cc68e02ed863a511579498419df1b8cb7639425b93c0eabaa8d5c1af3d",
         "authors": [
           "Aaron Sterling"
         ],
