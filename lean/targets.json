@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "442d02e4c7d1a68ba26f9fb9c0e31185e59418870acf35d84b7098a98a700a87",
-      "source": {
-        "revision": "39504fea6af5030c6846745129670a06852ffd0d",
-        "path": "README.md",
-        "sha256": "19e7d9cc68e02ed863a511579498419df1b8cb7639425b93c0eabaa8d5c1af3d",
-        "authors": [
-          "Aaron Sterling"
-        ],
-        "locator": "MathOverflow question 38632, opening objective, with earlier cross-post 1160.",
-        "prior_credit": "Sterling explicitly identifies the longstanding existence problem as the objective. Suetake excluded a collineation group of order sixteen. Akiyama and Suetake excluded a collineation group of order eight."
-      },
       "reading": {
         "en": {
           "statement": "Does a nondegenerate finite projective plane of order $12$ exist?",
@@ -35,7 +23,43 @@
           "title": "十二阶有限射影平面的存在性",
           "value": "现有索引中，十二阶是最小的待定阶。构造出这样的平面也会否证素数幂猜想。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "不同点和不同线的条件使同一对象配对不受唯一性公理约束。四边形排除空与退化几何，阶等于十二排除相邻阶数。",
+        "correspondence": {
+          "conclusion": "存在满足全部条件的一个平面即可证成命题。排除所有满足这些条件的平面即可证成其否定。",
+          "correspondence": "标准平面可经点和线的有限枚举表示，并从任意四边形取得 Mathlib 要求的配置。固定 Lean 阶数等于十二时，关联公理和计数反过来给出冻结稿所定义的平面。",
+          "definitions": "点与线通过 Membership 关联。ProjectivePlane 的两条配对公理与唯一性条件确定关联结构。其有限实例的阶等于每条线的点数减一。",
+          "hypotheses": "点类型和线类型各带 Fintype，平面满足关联及非退化公理。见证的阶固定为十二，对关联关系及其对称性没有额外约束。",
+          "reviewer": "site-review-coSz0bVZzpfKzlx0IPqsCSokc7FxXIs600SxlFxIm6Y",
+          "scope": "审查两帖的存在性目标。帖中另问计算搜索空间与部分进展。两篇共线变换群论文的排除只覆盖额外对称性成立的情形。",
+          "source_statement": "Aaron Sterling 在理论计算机科学 Stack Exchange 1160 和 MathOverflow 38632 的开头以同一句目标要求判定十二阶射影平面不存在的猜想。中英文题面均明确询问对应的存在性。"
+        },
+        "dependencies": "按题仓冻结提交指定的 Mathlib 版本阅读 Configuration 中的关联配置、阶及其有限计数定理，并用固定的 Formal Conjectures 声明比较量词与结论。",
+        "domains": "点和线是各自带有限枚举的类型，关联是二者之间任意的命题值关系。有限集合均可经枚举重标为给定大小的有限自然数类型。",
+        "evidence": {
+          "audit_sha256": "865ef16547c950bc2995b86d50e6b2487ac9c7d39ff2e6e324ba90f91de9120d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "468b102688e6be7d113884f1a49c41ae9fb32f4589848587e9ee5e65528910dd"
+        },
+        "nonvacuity": "肯定方向必须有实际有限平面见证。十二阶的计数条件强制每线十三点及全平面各一百五十七个点和线，空集和单线均无法作见证。",
+        "preparer": "site-publication-39504fea6af5030c6846745129670a06852ffd0d",
+        "reviewer": "site-review-coSz0bVZzpfKzlx0IPqsCSokc7FxXIs600SxlFxIm6Y",
+        "source_sha256": "19e7d9cc68e02ed863a511579498419df1b8cb7639425b93c0eabaa8d5c1af3d",
+        "target_digest": "442d02e4c7d1a68ba26f9fb9c0e31185e59418870acf35d84b7098a98a700a87"
+      },
+      "source": {
+        "authors": [
+          "Aaron Sterling"
+        ],
+        "locator": "MathOverflow question 38632, opening objective, with earlier cross-post 1160.",
+        "path": "README.md",
+        "prior_credit": "Sterling explicitly identifies the longstanding existence problem as the objective. Suetake excluded a collineation group of order sixteen. Akiyama and Suetake excluded a collineation group of order eight.",
+        "revision": "39504fea6af5030c6846745129670a06852ffd0d",
+        "sha256": "19e7d9cc68e02ed863a511579498419df1b8cb7639425b93c0eabaa8d5c1af3d"
+      },
+      "state": "ready",
+      "target_digest": "442d02e4c7d1a68ba26f9fb9c0e31185e59418870acf35d84b7098a98a700a87"
     }
   }
 }

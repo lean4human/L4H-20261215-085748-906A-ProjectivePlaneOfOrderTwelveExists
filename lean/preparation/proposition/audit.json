@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "空结构和退化结构无法充当平面见证，其他阶数的已知构造也不满足固定的自然数等式。",
+      "clause": "existence-en",
+      "conclusion": "证明该命题给出一座候选平面。证明其否定即得到 Sterling 所述的不存在结论。",
+      "definitions": "非退化有限射影平面按点线关联与四边形刻画，阶为每条直线所含点数减一。",
+      "dependencies": "由 Mathlib 的 ProjectivePlane、Fintype 和 order 表达点线配置及阶，所有对象在同一存在式内部绑定。",
+      "hypotheses": "见证必须满足有限性、平面公理和阶为十二。题面允许任意关联关系以及任意对称性。",
+      "nonvacuity": "一次肯定证明必须给出完整的有限关联结构及全部公理。仅给出点线个数无法产生见证。",
+      "quantifiers": "存在量词同时绑定点类型、线类型、关联关系、两个有限性见证以及该关联上的平面结构。",
+      "scope_and_credit": "英文问句对应两帖开头的数学目标。Sterling 是交叉发帖的作者，历史首提归属留待确认。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "即使可给出阶十一或十三的有限射影平面，它们也无法满足中文题面固定的阶十二。",
+      "clause": "existence-zh",
+      "conclusion": "若所得结构的阶恰为十二，则中文问题获肯定答复。排除全部这样的结构即得否定答复。",
+      "definitions": "「阶」指该平面每条线上点数减一，「非退化」由点线公理加四点无三共线表述。",
+      "dependencies": "正反两个答案使用同一闭合的 Lean 存在式。中文题面和英文题面中的十二均渲染为整数十二。",
+      "hypotheses": "点与线均为有限集合，全部公理应用于同一个关联结构。阶为十二是该结构必须满足的条件。",
+      "nonvacuity": "中文询问的是完整射影平面的存在性。只列出有限个点和直线而没有证明公理，不能成立。",
+      "quantifiers": "中文的「是否存在」询问至少一个见证。否定是对所有可能见证的排除，保留原帖的真假两种答案。",
+      "scope_and_credit": "中文题面保留 Sterling 两帖开头的判定范围。计算规模的比较和部分进展属于后续问题。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "有限类型本身允许空集和单元素集，但随后的平面配置排除这些情形。两类对象允许使用相同的标签集合。",
+      "clause": "finite-incidence",
+      "conclusion": "任意经典有限点线集合可各自枚举并搬运关联关系，因此用 Type 和 Fintype 表示保留了全部实例。",
+      "definitions": "Membership P L 给任意点与任意直线指定一个关联命题，Fintype 给各类型完整的有限枚举。",
+      "dependencies": "Lean 核心的 Membership 承载关联，Mathlib 的 Fintype 提供计数。固定目标将同一关联显式传给后续结构。",
+      "hypotheses": "两个载体都有限，点线关系本身保持任意。平面公理是在同一关系上进一步施加的条件。",
+      "nonvacuity": "有限性只能提供点和线的枚举。构造一个存在性见证还需要给出使两条配对公理成立的关联关系。",
+      "quantifiers": "点类型、线类型和点线关联全部存在量化，两个 Fintype 见证分别作用于所选的两个类型。",
+      "scope_and_credit": "两帖中的射影平面使用有限几何中的通常对象。该表示不择定坐标域，也不要求任何共线变换群。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "三角形三条边合计至多覆盖三十九点，少于一百五十七点。第四点既不同于已有三点，也不与其中任意两点共线。",
+      "clause": "plane-axioms",
+      "conclusion": "反向用阶十二的计数，从一线取两点、在线外取第三点，再从三角形三条边的并集外取第四点，得到标准四边形。",
+      "definitions": "HasLines 和 HasPoints 提供连线及交点，Nondegenerate 的 eq_or_eq 保证唯一性。exists_config 提供一个具体的三点三线配置。",
+      "dependencies": "题仓所固定的 Mathlib Configuration 文件中，Nondegenerate、HasPoints、HasLines 和 ProjectivePlane 给出公理，pointCount_eq 与 card_points 支持反向构造。",
+      "hypotheses": "取四边形 A、B、C、D，以 C、A、B 为三点、CD、AB、AD 为三线即得 exists_config。四边形也给出每线外一点及每点外一线。",
+      "nonvacuity": "exists_config 包含实际的点线以及关联和不关联事实，因而点集与线集不可能都空，也不能用全关联关系满足条件。",
+      "quantifiers": "配对公理对任意不同的两点和任意不同的两线成立。标准四边形公理再要求存在四个点。",
+      "scope_and_credit": "这个等价核对只使用射影平面的关联结构和有限计数。群论论文排除的附加对称性不进入定义。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "one_lt_order 得出有限非退化平面的阶至少为二。固定等式使阶为二等其他有限平面也不能充当见证。",
+      "clause": "order-and-counts",
+      "conclusion": "代入十二得每条线十三点，十二的平方加十二加一得一百五十七，点和直线分别有这一总数。",
+      "definitions": "Mathlib 以选定一点的关联线数减一定义阶，并证明它也等于任一直线的点数减一。",
+      "dependencies": "固定 Mathlib 提供 order、pointCount_eq、one_lt_order、card_points 与 card_lines，审核用这些声明的文本核对双语公式。",
+      "hypotheses": "有限性和 ProjectivePlane 条件使点线计数公式适用。阶等于十二是额外的等式，点线数是其推论。",
+      "nonvacuity": "这些计数是对假定存在的平面的约束。满足一百五十七与十三两个数值的空白关联表不能当作平面。",
+      "quantifiers": "阶的计数公式对见证中的每条线成立，点和线的总数由同一个平面的公共阶确定。",
+      "scope_and_credit": "计数与 Bruck 和 Ryser 原刊第 88 页的标准参数一致。十二模四余零，原刊定理一的模四前提在这里不成立。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "468b102688e6be7d113884f1a49c41ae9fb32f4589848587e9ee5e65528910dd",
+  "repository": "lean4human/L4H-20261215-085748-906A-ProjectivePlaneOfOrderTwelveExists",
+  "reviewer_operation": "site-review-coSz0bVZzpfKzlx0IPqsCSokc7FxXIs600SxlFxIm6Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Sterling 在 2010 年 9 月 11 日的理论计算机科学 Stack Exchange 1160 和 9 月 14 日的 MathOverflow 38632 都以开头的目标要求判定十二阶射影平面不存在的猜想。证成冻结 Lean 命题给出一例并推翻该猜想，证成否定则确认猜想。两帖后续的搜索规模和部分信息问题各自独立。有限平面可用任意点线类型和关联实现。反向由 Lean 的配对与唯一性公理得到标准关联公理，由阶数计数得到四边形和精确规模。Erdős 与 Larson 的原刊第 129 页讨论一般素数幂猜想。Matolcsi 与 Weiner 及 Erdős Problems 对十二阶的开放性有明确记载。两篇共线变换群结果只排除带指定子群的平面，固定 Formal Conjectures 声明以 sorry 结束。",
+  "source_digest": "19e7d9cc68e02ed863a511579498419df1b8cb7639425b93c0eabaa8d5c1af3d",
+  "target_id": "proposition"
+}
